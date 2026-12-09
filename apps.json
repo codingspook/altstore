@@ -1,0 +1,40 @@
+{
+  "name": "Quarterdeck",
+  "identifier": "com.manueldicampli.quarterdeck.source",
+  "subtitle": "La dashboard dei Mac di casa",
+  "description": "Sorgente di Quarterdeck, la dashboard per i Mac con Deckhand.",
+  "iconURL": "https://raw.githubusercontent.com/codingspook/quarterdeck-altstore/main/altstore-icon.png",
+  "tintColor": "#4F45C7",
+  "apps": [
+    {
+      "name": "Quarterdeck",
+      "bundleIdentifier": "com.manueldicampli.quarterdeck",
+      "developerName": "Manuel",
+      "subtitle": "Controlla i tuoi Mac da un vecchio iPhone",
+      "localizedDescription": "Dashboard per controllare più Mac dall'iPhone: risorse, audio, musica, app, Comandi Rapidi, sessioni di Claude Code e Grok Build. Si collega a Deckhand su ogni Mac della rete locale con il codice di abbinamento.",
+      "iconURL": "https://raw.githubusercontent.com/codingspook/quarterdeck-altstore/main/altstore-icon.png",
+      "tintColor": "#4F45C7",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "20261209.233027",
+          "date": "2026-12-09T23:30:34+01:00",
+          "downloadURL": "https://github.com/codingspook/quarterdeck-altstore/releases/download/1.0-20261209.233027/Quarterdeck.ipa",
+          "size": 1662976,
+          "sha256": "58a4d1d5515c6caa6fbd2a8b60e6225308a9fd8ee66cf18c2a8682774282a9c8",
+          "minOSVersion": "15.0",
+          "localizedDescription": "Prima versione dalla sorgente AltStore su GitHub."
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Quarterdeck cerca i Mac con Deckhand nella tua rete locale per controllarli.",
+          "NSLocationWhenInUseUsageDescription": "Quarterdeck usa la tua posizione approssimativa per mostrare il meteo."
+        }
+      }
+    }
+  ],
+  "news": []
+}
