@@ -47,7 +47,6 @@
       "appPermissions": {
         "entitlements": [],
         "privacy": {
-          "NSAppleMusicUsageDescription": "WaveSet usa i brani della tua libreria Musica per farli partire sul drop all'inizio di ogni serie.",
           "NSCameraUsageDescription": "WaveSet usa la fotocamera per girare video e scattare foto durante l'allenamento, anche in una finestrella mentre guardi il timer.",
           "NSHealthShareUsageDescription": "WaveSet legge il tuo peso per stimare le calorie attive degli allenamenti.",
           "NSHealthUpdateUsageDescription": "WaveSet salva gli allenamenti in Salute con le calorie attive stimate. La sessione di allenamento tiene aggiornati il timer e la Live Activity anche a schermo bloccato.",
@@ -57,6 +56,16 @@
         }
       },
       "versions": [
+        {
+          "version": "1.2",
+          "buildVersion": "3",
+          "date": "2026-12-10T15:25:28+01:00",
+          "localizedDescription": "Importazione di allenamenti ed esercizi da file JSON, gruppi di allenamenti, storico accanto al + in Allenamenti, musica senza vuoti prima del drop, barra del volume rifatta, recupero a passi di 15 secondi e meno consumo di batteria. Tolta per ora l'integrazione con Spotify e Apple Music.",
+          "downloadURL": "https://github.com/codingspook/altstore/releases/download/waveset-1.2-3/WaveSet-1.2-3.ipa",
+          "size": 8340463,
+          "sha256": "eabf5b6363bc2cc1fc829eda3c5eb0fc88aee612d073ae4d4482fc6d63e744ba",
+          "minOSVersion": "26.0"
+        },
         {
           "version": "1.1",
           "buildVersion": "2",
