@@ -18,13 +18,13 @@
       "versions": [
         {
           "version": "1.0",
-          "buildVersion": "20261210.145410",
-          "date": "2026-12-10T14:54:22+01:00",
-          "downloadURL": "https://github.com/codingspook/altstore/releases/download/1.0-20261210.145410/Quarterdeck.ipa",
-          "size": 1710802,
-          "sha256": "dd1e6674e512aec0576745bdb8a98d264a2b1f384a17da6f158734dd90a197b1",
+          "buildVersion": "20261210.161910",
+          "date": "2026-12-10T16:19:21+01:00",
+          "downloadURL": "https://github.com/codingspook/altstore/releases/download/1.0-20261210.161910/Quarterdeck.ipa",
+          "size": 1705377,
+          "sha256": "bac2cdd9da8452c2a4870b5b43816cf8dee79aeffd24010cdb7c0ebcf968c6c3",
           "minOSVersion": "15.0",
-          "localizedDescription": "Card Agents: il long press non apre più la lista (usa la lente), + per una nuova sessione Claude o Grok, prima le sessioni che chiedono un intervento."
+          "localizedDescription": "Tab dei Mac: quelle non selezionate sono cerchi interi accanto alla pill del Mac selezionato, senza più tagli. Card Agents: barre di usage accanto al titolo al posto dei contatori, sempre tre sessioni anche in orizzontale, righe che riempiono la card e riga Nuova sessione a tutta larghezza."
         }
       ],
       "appPermissions": {
