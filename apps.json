@@ -18,13 +18,13 @@
       "versions": [
         {
           "version": "1.0",
-          "buildVersion": "20261210.164603",
-          "date": "2026-12-10T16:46:14+01:00",
-          "downloadURL": "https://github.com/codingspook/altstore/releases/download/1.0-20261210.164603/Quarterdeck.ipa",
-          "size": 1807764,
-          "sha256": "728df41fa4fd16937ef3becc400ce8100d29a09d1bdfcf8c6be09636c75a24f1",
+          "buildVersion": "20261210.171540",
+          "date": "2026-12-10T17:16:00+01:00",
+          "downloadURL": "https://github.com/codingspook/altstore/releases/download/1.0-20261210.171540/Quarterdeck.ipa",
+          "size": 1807901,
+          "sha256": "af38f63d09d4ea5ceced9da5aaa83023704cf5d0f8aea6938e733a14f849294f",
           "minOSVersion": "15.0",
-          "localizedDescription": "Messaggi a voce: tieni premuta una sessione Claude o Grok, parla e rilascia per inviare (hai 2 secondi per annullare). Scorri a sinistra per annullare, in su per le mani libere. Con VoiceOver c'è l'azione \"Detta un messaggio\". La prima volta iOS chiede microfono e riconoscimento vocale."
+          "localizedDescription": "Pulsanti dei Mac nella barra in alto perfettamente tondi anche su iOS 15: cerchio quando mostrano solo l'icona, pill con estremi tondi quando sono selezionati."
         }
       ],
       "appPermissions": {
