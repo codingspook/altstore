@@ -18,13 +18,13 @@
       "versions": [
         {
           "version": "1.0",
-          "buildVersion": "20261210.110809",
-          "date": "2026-12-10T11:08:24+01:00",
-          "downloadURL": "https://github.com/codingspook/quarterdeck-altstore/releases/download/1.0-20261210.110809/Quarterdeck.ipa",
-          "size": 1686112,
-          "sha256": "205020f96f150970489e14b8901ea4c5aff68930ee117954a62e09908bbadebd",
+          "buildVersion": "20261210.113150",
+          "date": "2026-12-10T11:32:04+01:00",
+          "downloadURL": "https://github.com/codingspook/quarterdeck-altstore/releases/download/1.0-20261210.113150/Quarterdeck.ipa",
+          "size": 1703315,
+          "sha256": "0131b0500a8bfa511571ec8cbb8d71459ed136b467792827e1dc6593211141da",
           "minOSVersion": "15.0",
-          "localizedDescription": "Torna il trascinamento con un dito per cambiare Mac: la pagina segue il dito e mostra il Mac accanto."
+          "localizedDescription": "Mini player in verticale in vetro smerigliato su iOS 15; ritocchi alle tab dei Mac."
         }
       ],
       "appPermissions": {
