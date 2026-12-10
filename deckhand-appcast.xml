@@ -9,7 +9,7 @@
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>Si aggiorna da solo: controlla ogni ora, installa e si riavvia senza chiedere. L'iPhone può chiedere l'aggiornamento subito (menu ··· › Deckhand sui Mac).</p>]]></description>
-      <enclosure url="https://github.com/codingspook/quarterdeck-altstore/releases/download/deckhand-1.0-20261210.103059/Deckhand.zip" sparkle:edSignature="Lb1XmYGMYcbz6NoC5zm80/3Njz0nxsWG2cdctzzzg6o69OrkHpSDoJcEG/SLTSziJZgscJ07ELHaauFF8b0KAQ==" length="2848774" type="application/octet-stream"/>
+      <enclosure url="https://github.com/codingspook/altstore/releases/download/deckhand-1.0-20261210.103059/Deckhand.zip" sparkle:edSignature="Lb1XmYGMYcbz6NoC5zm80/3Njz0nxsWG2cdctzzzg6o69OrkHpSDoJcEG/SLTSziJZgscJ07ELHaauFF8b0KAQ==" length="2848774" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>

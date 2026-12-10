@@ -1,9 +1,9 @@
 {
-  "name": "Quarterdeck",
+  "name": "App di Manuel",
   "identifier": "com.manueldicampli.quarterdeck.source",
-  "subtitle": "La dashboard dei Mac di casa",
-  "description": "Sorgente delle app di Manuel: Quarterdeck, WaveSet e WearWhat.",
-  "iconURL": "https://raw.githubusercontent.com/codingspook/quarterdeck-altstore/main/altstore-icon.png",
+  "subtitle": "Quarterdeck, WaveSet e WearWhat",
+  "description": "Sorgente AltStore delle app di Manuel: Quarterdeck, WaveSet e WearWhat.",
+  "iconURL": "https://raw.githubusercontent.com/codingspook/altstore/main/altstore-icon.png",
   "tintColor": "#4F45C7",
   "apps": [
     {
@@ -12,7 +12,7 @@
       "developerName": "Manuel",
       "subtitle": "Controlla i tuoi Mac da un vecchio iPhone",
       "localizedDescription": "Dashboard per controllare più Mac dall'iPhone: risorse, audio, musica, app, Comandi Rapidi, sessioni di Claude Code e Grok Build. Si collega a Deckhand su ogni Mac della rete locale con il codice di abbinamento.",
-      "iconURL": "https://raw.githubusercontent.com/codingspook/quarterdeck-altstore/main/altstore-icon.png",
+      "iconURL": "https://raw.githubusercontent.com/codingspook/altstore/main/altstore-icon.png",
       "tintColor": "#4F45C7",
       "category": "utilities",
       "versions": [
@@ -20,7 +20,7 @@
           "version": "1.0",
           "buildVersion": "20261210.113150",
           "date": "2026-12-10T11:32:04+01:00",
-          "downloadURL": "https://github.com/codingspook/quarterdeck-altstore/releases/download/1.0-20261210.113150/Quarterdeck.ipa",
+          "downloadURL": "https://github.com/codingspook/altstore/releases/download/1.0-20261210.113150/Quarterdeck.ipa",
           "size": 1703315,
           "sha256": "0131b0500a8bfa511571ec8cbb8d71459ed136b467792827e1dc6593211141da",
           "minOSVersion": "15.0",
@@ -41,7 +41,7 @@
       "developerName": "Manuel",
       "subtitle": "Timer per allenamenti a serie con musica",
       "localizedDescription": "WaveSet: timer per allenamenti a serie, con la musica che parte sul drop all'inizio di ogni serie.",
-      "iconURL": "https://raw.githubusercontent.com/codingspook/quarterdeck-altstore/main/waveset-icon.png",
+      "iconURL": "https://raw.githubusercontent.com/codingspook/altstore/main/waveset-icon.png",
       "tintColor": "#3FB8A0",
       "category": "lifestyle",
       "appPermissions": {
@@ -62,7 +62,7 @@
           "buildVersion": "2",
           "date": "2026-12-09T00:00:00+01:00",
           "localizedDescription": "Nuova versione di WaveSet con le ultime novità.",
-          "downloadURL": "https://github.com/codingspook/quarterdeck-altstore/releases/download/waveset-1.1-2/WaveSet-1.1-2.ipa",
+          "downloadURL": "https://github.com/codingspook/altstore/releases/download/waveset-1.1-2/WaveSet-1.1-2.ipa",
           "size": 8417014,
           "sha256": "cb820d4228b00fb921411eaff17ecbaf6d96390dba497a92b1bca1f4000b18d6",
           "minOSVersion": "26.0"
@@ -75,7 +75,7 @@
       "developerName": "Manuel",
       "subtitle": "Il guardaroba, vestito dall'AI",
       "localizedDescription": "Fotografa i capi e WearWhat li cataloga, poi propone l'outfit del giorno in base al meteo e agli impegni.",
-      "iconURL": "https://raw.githubusercontent.com/codingspook/quarterdeck-altstore/main/wearwhat-icon.png",
+      "iconURL": "https://raw.githubusercontent.com/codingspook/altstore/main/wearwhat-icon.png",
       "tintColor": "#1C1C1E",
       "category": "lifestyle",
       "versions": [
@@ -84,7 +84,7 @@
           "buildVersion": "1",
           "date": "2026-12-10T14:16:00+01:00",
           "localizedDescription": "Prima build: accesso, onboarding, guardaroba, outfit e Oggi.",
-          "downloadURL": "https://github.com/codingspook/quarterdeck-altstore/releases/download/wearwhat-0.1-1/WearWhat.ipa",
+          "downloadURL": "https://github.com/codingspook/altstore/releases/download/wearwhat-0.1-1/WearWhat.ipa",
           "size": 699067,
           "sha256": "6d5b13b83a2d4cbbb77031ad448623a59509939757de27032b1f965381781086",
           "minOSVersion": "26.0"
