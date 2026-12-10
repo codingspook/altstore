@@ -18,20 +18,22 @@
       "versions": [
         {
           "version": "1.0",
-          "buildVersion": "20261210.161910",
-          "date": "2026-12-10T16:19:21+01:00",
-          "downloadURL": "https://github.com/codingspook/altstore/releases/download/1.0-20261210.161910/Quarterdeck.ipa",
-          "size": 1705377,
-          "sha256": "bac2cdd9da8452c2a4870b5b43816cf8dee79aeffd24010cdb7c0ebcf968c6c3",
+          "buildVersion": "20261210.164603",
+          "date": "2026-12-10T16:46:14+01:00",
+          "downloadURL": "https://github.com/codingspook/altstore/releases/download/1.0-20261210.164603/Quarterdeck.ipa",
+          "size": 1807764,
+          "sha256": "728df41fa4fd16937ef3becc400ce8100d29a09d1bdfcf8c6be09636c75a24f1",
           "minOSVersion": "15.0",
-          "localizedDescription": "Tab dei Mac: quelle non selezionate sono cerchi interi accanto alla pill del Mac selezionato, senza più tagli. Card Agents: barre di usage accanto al titolo al posto dei contatori, sempre tre sessioni anche in orizzontale, righe che riempiono la card e riga Nuova sessione a tutta larghezza."
+          "localizedDescription": "Messaggi a voce: tieni premuta una sessione Claude o Grok, parla e rilascia per inviare (hai 2 secondi per annullare). Scorri a sinistra per annullare, in su per le mani libere. Con VoiceOver c'è l'azione \"Detta un messaggio\". La prima volta iOS chiede microfono e riconoscimento vocale."
         }
       ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {
           "NSLocalNetworkUsageDescription": "Quarterdeck cerca i Mac con Deckhand nella tua rete locale per controllarli.",
-          "NSLocationWhenInUseUsageDescription": "Quarterdeck usa la tua posizione approssimativa per mostrare il meteo."
+          "NSLocationWhenInUseUsageDescription": "Quarterdeck usa la tua posizione approssimativa per mostrare il meteo.",
+          "NSMicrophoneUsageDescription": "Quarterdeck usa il microfono per dettare i messaggi alle sessioni di Claude e Grok.",
+          "NSSpeechRecognitionUsageDescription": "Quarterdeck trascrive la tua voce in testo per inviarlo alle sessioni di Claude e Grok."
         }
       }
     },
