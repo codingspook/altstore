@@ -18,13 +18,13 @@
       "versions": [
         {
           "version": "1.0",
-          "buildVersion": "20261210.103003",
-          "date": "2026-12-10T10:30:29+01:00",
-          "downloadURL": "https://github.com/codingspook/quarterdeck-altstore/releases/download/1.0-20261210.103003/Quarterdeck.ipa",
-          "size": 1670036,
-          "sha256": "4cb8b6014cea9e54c2fb3f1754e55ec27b84e96a8aea36db0f9dbdcc5f8e3fa6",
+          "buildVersion": "20261210.110809",
+          "date": "2026-12-10T11:08:24+01:00",
+          "downloadURL": "https://github.com/codingspook/quarterdeck-altstore/releases/download/1.0-20261210.110809/Quarterdeck.ipa",
+          "size": 1686112,
+          "sha256": "205020f96f150970489e14b8901ea4c5aff68930ee117954a62e09908bbadebd",
           "minOSVersion": "15.0",
-          "localizedDescription": "Menu ··· › Deckhand sui Mac: versione di Deckhand su ogni Mac e pulsante Aggiorna ora."
+          "localizedDescription": "Torna il trascinamento con un dito per cambiare Mac: la pagina segue il dito e mostra il Mac accanto."
         }
       ],
       "appPermissions": {
