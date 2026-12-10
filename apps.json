@@ -91,6 +91,16 @@
       "category": "lifestyle",
       "versions": [
         {
+          "version": "0.2",
+          "buildVersion": "3",
+          "date": "2026-12-10T18:12:40+01:00",
+          "localizedDescription": "Posizioni nel guardaroba: dai un nome ai posti dell'armadio (es. Ripiano 1, Cassetto 2) e scegli dove si trova ogni capo. Le card dei look mostrano la foto del try-on, ora quadrata. I caricamenti non si interrompono più cambiando tab.",
+          "downloadURL": "https://github.com/codingspook/altstore/releases/download/wearwhat-0.2-3/WearWhat.ipa",
+          "size": 6785902,
+          "sha256": "0b7f6112f8d8fa6d22eea917e0baa4a13731a6403a3cfebf21250b5ed95d7b5b",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.1",
           "buildVersion": "1",
           "date": "2026-12-10T14:16:00+01:00",
@@ -104,7 +114,7 @@
       "appPermissions": {
         "entitlements": [],
         "privacy": {
-          "NSCalendarsFullAccessUsageDescription": "WearWhat legge gli eventi di oggi per proporti l'outfit giusto per ogni occasione.",
+          "NSCalendarsFullAccessUsageDescription": "WearWhat legge il calendario per proporti l'outfit di oggi e per associare un outfit agli eventi dei prossimi giorni.",
           "NSCameraUsageDescription": "WearWhat usa la fotocamera per fotografare i tuoi capi e la tua foto base per il try-on.",
           "NSLocationWhenInUseUsageDescription": "WearWhat usa la tua posizione per il meteo e suggerire outfit adatti.",
           "NSPhotoLibraryUsageDescription": "WearWhat accede alle foto per importare capi e la tua foto base."
