@@ -2,7 +2,7 @@
   "name": "Quarterdeck",
   "identifier": "com.manueldicampli.quarterdeck.source",
   "subtitle": "La dashboard dei Mac di casa",
-  "description": "Sorgente di Quarterdeck, la dashboard per i Mac con Deckhand.",
+  "description": "Sorgente delle app di Manuel: Quarterdeck, WaveSet e WearWhat.",
   "iconURL": "https://raw.githubusercontent.com/codingspook/quarterdeck-altstore/main/altstore-icon.png",
   "tintColor": "#4F45C7",
   "apps": [
@@ -32,6 +32,71 @@
         "privacy": {
           "NSLocalNetworkUsageDescription": "Quarterdeck cerca i Mac con Deckhand nella tua rete locale per controllarli.",
           "NSLocationWhenInUseUsageDescription": "Quarterdeck usa la tua posizione approssimativa per mostrare il meteo."
+        }
+      }
+    },
+    {
+      "name": "WaveSet",
+      "bundleIdentifier": "it.waveset.WaveSet",
+      "developerName": "Manuel",
+      "subtitle": "Timer per allenamenti a serie con musica",
+      "localizedDescription": "WaveSet: timer per allenamenti a serie, con la musica che parte sul drop all'inizio di ogni serie.",
+      "iconURL": "https://raw.githubusercontent.com/codingspook/quarterdeck-altstore/main/waveset-icon.png",
+      "tintColor": "#3FB8A0",
+      "category": "lifestyle",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSAppleMusicUsageDescription": "WaveSet usa i brani della tua libreria Musica per farli partire sul drop all'inizio di ogni serie.",
+          "NSCameraUsageDescription": "WaveSet usa la fotocamera per girare video e scattare foto durante l'allenamento, anche in una finestrella mentre guardi il timer.",
+          "NSHealthShareUsageDescription": "WaveSet legge il tuo peso per stimare le calorie attive degli allenamenti.",
+          "NSHealthUpdateUsageDescription": "WaveSet salva gli allenamenti in Salute con le calorie attive stimate. La sessione di allenamento tiene aggiornati il timer e la Live Activity anche a schermo bloccato.",
+          "NSMicrophoneUsageDescription": "WaveSet usa il microfono per registrare l'audio dei video.",
+          "NSPhotoLibraryAddUsageDescription": "WaveSet salva le foto e i video che scatti nella tua libreria Foto.",
+          "NSPhotoLibraryUsageDescription": "WaveSet apre le foto e i video girati durante l'allenamento per farteli rivedere senza uscire dall'app."
+        }
+      },
+      "versions": [
+        {
+          "version": "1.1",
+          "buildVersion": "2",
+          "date": "2026-12-09T00:00:00+01:00",
+          "localizedDescription": "Nuova versione di WaveSet con le ultime novità.",
+          "downloadURL": "https://github.com/codingspook/quarterdeck-altstore/releases/download/waveset-1.1-2/WaveSet-1.1-2.ipa",
+          "size": 8417014,
+          "sha256": "cb820d4228b00fb921411eaff17ecbaf6d96390dba497a92b1bca1f4000b18d6",
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
+      "name": "WearWhat",
+      "bundleIdentifier": "com.wearwhat.ios",
+      "developerName": "Manuel",
+      "subtitle": "Il guardaroba, vestito dall'AI",
+      "localizedDescription": "Fotografa i capi e WearWhat li cataloga, poi propone l'outfit del giorno in base al meteo e agli impegni.",
+      "iconURL": "https://raw.githubusercontent.com/codingspook/quarterdeck-altstore/main/wearwhat-icon.png",
+      "tintColor": "#1C1C1E",
+      "category": "lifestyle",
+      "versions": [
+        {
+          "version": "0.1",
+          "buildVersion": "1",
+          "date": "2026-12-10T14:16:00+01:00",
+          "localizedDescription": "Prima build: accesso, onboarding, guardaroba, outfit e Oggi.",
+          "downloadURL": "https://github.com/codingspook/quarterdeck-altstore/releases/download/wearwhat-0.1-1/WearWhat.ipa",
+          "size": 699067,
+          "sha256": "6d5b13b83a2d4cbbb77031ad448623a59509939757de27032b1f965381781086",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCalendarsFullAccessUsageDescription": "WearWhat legge gli eventi di oggi per proporti l'outfit giusto per ogni occasione.",
+          "NSCameraUsageDescription": "WearWhat usa la fotocamera per fotografare i tuoi capi e la tua foto base per il try-on.",
+          "NSLocationWhenInUseUsageDescription": "WearWhat usa la tua posizione per il meteo e suggerire outfit adatti.",
+          "NSPhotoLibraryUsageDescription": "WearWhat accede alle foto per importare capi e la tua foto base."
         }
       }
     }
