@@ -18,13 +18,13 @@
       "versions": [
         {
           "version": "1.0",
-          "buildVersion": "20261211.150953",
-          "date": "2026-12-11T15:10:21+01:00",
-          "downloadURL": "https://github.com/codingspook/altstore/releases/download/1.0-20261211.150953/Quarterdeck.ipa",
-          "size": 1857341,
-          "sha256": "bb2d27d2ec1ac0cbc7acf1d4fa07c6cd38f21a76a9da6ed4bdc259bbede3b0b1",
+          "buildVersion": "20261211.161311",
+          "date": "2026-12-11T16:13:32+01:00",
+          "downloadURL": "https://github.com/codingspook/altstore/releases/download/1.0-20261211.161311/Quarterdeck.ipa",
+          "size": 1858100,
+          "sha256": "e1663286fb1d62cbef1155931736174de2b65b4ce6531ee6e2b23fca4e12a857",
           "minOSVersion": "15.0",
-          "localizedDescription": "Split view: corretta la pill del Mac che su iOS 15 restava larga poche lettere; ora usa tutto lo spazio libero."
+          "localizedDescription": "Split view: tenendo premuta una sessione si detta un messaggio, come nella home."
         }
       ],
       "appPermissions": {
