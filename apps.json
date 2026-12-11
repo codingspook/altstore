@@ -18,13 +18,13 @@
       "versions": [
         {
           "version": "1.0",
-          "buildVersion": "20261211.145516",
-          "date": "2026-12-11T14:55:43+01:00",
-          "downloadURL": "https://github.com/codingspook/altstore/releases/download/1.0-20261211.145516/Quarterdeck.ipa",
-          "size": 1856595,
-          "sha256": "2bc02bb14cc7dd507e1980062913dbc9c0ee498150661d51ea1957744e5f5f65",
+          "buildVersion": "20261211.150953",
+          "date": "2026-12-11T15:10:21+01:00",
+          "downloadURL": "https://github.com/codingspook/altstore/releases/download/1.0-20261211.150953/Quarterdeck.ipa",
+          "size": 1857341,
+          "sha256": "bb2d27d2ec1ac0cbc7acf1d4fa07c6cd38f21a76a9da6ed4bdc259bbede3b0b1",
           "minOSVersion": "15.0",
-          "localizedDescription": "Split view: la pill del Mac mostra sempre il nome, troncato con i puntini se non entra, finché se ne legge una parte."
+          "localizedDescription": "Split view: corretta la pill del Mac che su iOS 15 restava larga poche lettere; ora usa tutto lo spazio libero."
         }
       ],
       "appPermissions": {
