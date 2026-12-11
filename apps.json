@@ -18,13 +18,13 @@
       "versions": [
         {
           "version": "1.0",
-          "buildVersion": "20261211.110656",
-          "date": "2026-12-11T11:07:28+01:00",
-          "downloadURL": "https://github.com/codingspook/altstore/releases/download/1.0-20261211.110656/Quarterdeck.ipa",
-          "size": 1814594,
-          "sha256": "1f3c27dc82c5984fb8c8206b86d417f4d4ceb5a433807a3b40270865904f653b",
+          "buildVersion": "20261211.130429",
+          "date": "2026-12-11T13:04:54+01:00",
+          "downloadURL": "https://github.com/codingspook/altstore/releases/download/1.0-20261211.130429/Quarterdeck.ipa",
+          "size": 1864196,
+          "sha256": "fa0b963f9cc1e455a5b71704f14da7b8133ebb2c6e83223d8e79e135dc366378",
           "minOSVersion": "15.0",
-          "localizedDescription": "Progetti Claude: una riga per progetto con quanti thread sono al lavoro e quanti completati; i thread mostrano il loro nome e il progetto."
+          "localizedDescription": "Split view: pulsante nella barra in alto per affiancare due widget (App o Agents) di qualunque Mac, con il Mac di riferimento e il suo stato in alto."
         }
       ],
       "appPermissions": {
