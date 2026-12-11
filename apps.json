@@ -18,13 +18,13 @@
       "versions": [
         {
           "version": "1.0",
-          "buildVersion": "20261211.130429",
-          "date": "2026-12-11T13:04:54+01:00",
-          "downloadURL": "https://github.com/codingspook/altstore/releases/download/1.0-20261211.130429/Quarterdeck.ipa",
-          "size": 1864196,
-          "sha256": "fa0b963f9cc1e455a5b71704f14da7b8133ebb2c6e83223d8e79e135dc366378",
+          "buildVersion": "20261211.141444",
+          "date": "2026-12-11T14:15:07+01:00",
+          "downloadURL": "https://github.com/codingspook/altstore/releases/download/1.0-20261211.141444/Quarterdeck.ipa",
+          "size": 1854984,
+          "sha256": "cc397dcd168f3e08b663723d8d3454c2ff7b4ec9520e3a2d6efb203be9305d99",
           "minOSVersion": "15.0",
-          "localizedDescription": "Split view: pulsante nella barra in alto per affiancare due widget (App o Agents) di qualunque Mac, con il Mac di riferimento e il suo stato in alto."
+          "localizedDescription": "Split view in verticale: i due widget stanno uno sopra l'altro."
         }
       ],
       "appPermissions": {
