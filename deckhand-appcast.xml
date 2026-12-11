@@ -3,13 +3,13 @@
   <channel>
     <title>Deckhand</title>
     <item>
-      <title>Deckhand 1.0 (20261211.110737)</title>
-      <pubDate>Fri, 11 Dec 2026 11:08:01 +0100</pubDate>
-      <sparkle:version>20261211.110737</sparkle:version>
+      <title>Deckhand 1.0 (20261211.121820)</title>
+      <pubDate>Fri, 11 Dec 2026 12:18:49 +0100</pubDate>
+      <sparkle:version>20261211.121820</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Progetti Claude: i thread hanno il loro nome, il progetto e il repository giusto; il coordinatore del progetto riassume quanti thread sono al lavoro e quanti completati.</p>]]></description>
-      <enclosure url="https://github.com/codingspook/altstore/releases/download/deckhand-1.0-20261211.110737/Deckhand.zip" sparkle:edSignature="YV++XzOSxHddUlkaoqCezmap6le5Y9UehwYnCxXsdMTV+nhdO2t/idg6Sb9Ft2eEBDRHHYo/a70ZAHMLmKtnAg==" length="2906740" type="application/octet-stream"/>
+      <description><![CDATA[<p>Device Hub (dentro Xcode) ora compare tra le app del Mac.</p>]]></description>
+      <enclosure url="https://github.com/codingspook/altstore/releases/download/deckhand-1.0-20261211.121820/Deckhand.zip" sparkle:edSignature="3SVlgTPALMGiaa3JiiHaFUxqG9dvpVwiXY9haoDDSLcNqXTJbFPYmB5i+1kPg1fpzuJpu0WCrDKokbxi8UuWCQ==" length="2906951" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
