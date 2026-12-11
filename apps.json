@@ -18,13 +18,13 @@
       "versions": [
         {
           "version": "1.0",
-          "buildVersion": "20261211.141444",
-          "date": "2026-12-11T14:15:07+01:00",
-          "downloadURL": "https://github.com/codingspook/altstore/releases/download/1.0-20261211.141444/Quarterdeck.ipa",
-          "size": 1854984,
-          "sha256": "cc397dcd168f3e08b663723d8d3454c2ff7b4ec9520e3a2d6efb203be9305d99",
+          "buildVersion": "20261211.144340",
+          "date": "2026-12-11T14:44:11+01:00",
+          "downloadURL": "https://github.com/codingspook/altstore/releases/download/1.0-20261211.144340/Quarterdeck.ipa",
+          "size": 1856598,
+          "sha256": "ddccc7800676cc174554982da3cea60c858829c29d78bd6c37eac1d9d4186533",
           "minOSVersion": "15.0",
-          "localizedDescription": "Split view in verticale: i due widget stanno uno sopra l'altro."
+          "localizedDescription": "Split view: lo switch App/Agents è ora un solo pulsante a icona che cambia modalità, così in orizzontale su iPhone 7 si leggono CPU e RAM nelle tab dei Mac."
         }
       ],
       "appPermissions": {
