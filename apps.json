@@ -18,13 +18,13 @@
       "versions": [
         {
           "version": "1.0",
-          "buildVersion": "20261210.171540",
-          "date": "2026-12-10T17:16:00+01:00",
-          "downloadURL": "https://github.com/codingspook/altstore/releases/download/1.0-20261210.171540/Quarterdeck.ipa",
-          "size": 1807901,
-          "sha256": "af38f63d09d4ea5ceced9da5aaa83023704cf5d0f8aea6938e733a14f849294f",
+          "buildVersion": "20261211.110656",
+          "date": "2026-12-11T11:07:28+01:00",
+          "downloadURL": "https://github.com/codingspook/altstore/releases/download/1.0-20261211.110656/Quarterdeck.ipa",
+          "size": 1814594,
+          "sha256": "1f3c27dc82c5984fb8c8206b86d417f4d4ceb5a433807a3b40270865904f653b",
           "minOSVersion": "15.0",
-          "localizedDescription": "Pulsanti dei Mac nella barra in alto perfettamente tondi anche su iOS 15: cerchio quando mostrano solo l'icona, pill con estremi tondi quando sono selezionati."
+          "localizedDescription": "Progetti Claude: una riga per progetto con quanti thread sono al lavoro e quanti completati; i thread mostrano il loro nome e il progetto."
         }
       ],
       "appPermissions": {
