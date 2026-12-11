@@ -91,6 +91,16 @@
       "category": "lifestyle",
       "versions": [
         {
+          "version": "0.3",
+          "buildVersion": "4",
+          "date": "2026-12-11T09:40:31+01:00",
+          "localizedDescription": "Inventa un capo: quando ti manca un pezzo per completare un outfit, descrivi a cosa ti serve e l'AI propone tre capi da abbinare, ciascuno con la sua immagine. Salvali nella nuova Lista desideri (dal Guardaroba) e cercali online su Google Shopping, Zalando o Amazon. Si apre anche dal composer con «Manca un capo? Inventalo».",
+          "downloadURL": "https://github.com/codingspook/altstore/releases/download/wearwhat-0.3-4/WearWhat.ipa",
+          "size": 6914635,
+          "sha256": "4939d5b87b74c1ea25bb3ade04c8a35ef52c39b00b516c9f26991976f3576993",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.2",
           "buildVersion": "3",
           "date": "2026-12-10T18:12:40+01:00",
