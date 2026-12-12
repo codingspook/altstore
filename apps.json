@@ -121,6 +121,16 @@
       "category": "lifestyle",
       "versions": [
         {
+          "version": "0.4",
+          "buildVersion": "5",
+          "date": "2026-12-12T19:10:41+01:00",
+          "localizedDescription": "I look di oggi si creano solo quando lo chiedi: nella tab Oggi c'è una mini card per ogni occasione che avvia la generazione. Aggiornare la giornata non rigenera nulla e i look del giorno restano salvati. Un look si apre in anteprima senza salvare niente; il try-on parte solo dal suo pulsante.",
+          "downloadURL": "https://github.com/codingspook/altstore/releases/download/wearwhat-0.4-5/WearWhat.ipa",
+          "size": 6973794,
+          "sha256": "d0933a1e5f4870eaa23e4e1a7fb31015dbbab5b3da693debf5c8b91c75de6e3d",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.3",
           "buildVersion": "4",
           "date": "2026-12-11T09:40:31+01:00",
