@@ -59,6 +59,16 @@
       },
       "versions": [
         {
+          "version": "1.4",
+          "buildVersion": "5",
+          "date": "2026-12-12T12:21:29+01:00",
+          "localizedDescription": "Complex: il conto alla rovescia 3-2-1 suona anche alla fine degli hold quando non c'è recupero tra gli elementi.",
+          "downloadURL": "https://github.com/codingspook/altstore/releases/download/waveset-1.4-5/WaveSet-1.4-5.ipa",
+          "size": 8382549,
+          "sha256": "da80fbfff6a3684626773a5cef6306b54f2cef7e0e5c684788cb77e0b19597f3",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.3",
           "buildVersion": "4",
           "date": "2026-12-11T15:53:48+01:00",
