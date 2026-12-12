@@ -59,6 +59,16 @@
       },
       "versions": [
         {
+          "version": "1.5",
+          "buildVersion": "6",
+          "date": "2026-12-12T12:46:40+01:00",
+          "localizedDescription": "Complicazioni di Apple Watch con anelli e barre colorati per fase: arancione nella preparazione, il colore dell'app nelle serie, blu nel recupero e giallo in pausa.",
+          "downloadURL": "https://github.com/codingspook/altstore/releases/download/waveset-1.5-6/WaveSet-1.5-6.ipa",
+          "size": 8382549,
+          "sha256": "319b91abd43c19adb1a22049c972e5d9d3b0de8800b1ddaba16f0cdf1d19c44c",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.4",
           "buildVersion": "5",
           "date": "2026-12-12T12:21:29+01:00",
