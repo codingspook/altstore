@@ -122,6 +122,16 @@
       "versions": [
         {
           "version": "0.5",
+          "buildVersion": "7",
+          "date": "2026-12-13T14:56:49+01:00",
+          "localizedDescription": "Pull to refresh nella tab Oggi: lo spinner accanto al titolo ora si vede per tutto l'aggiornamento. La card del meteo mostra il cielo e la temperatura di adesso (con la luna di notte), non più il tempo peggiore della giornata.",
+          "downloadURL": "https://github.com/codingspook/altstore/releases/download/wearwhat-0.5-7/WearWhat.ipa",
+          "size": 7026810,
+          "sha256": "0ba0c7475569ebd3fe737b275ad18a9b422d8bf93e01e158aa00e5db3e04a134",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.5",
           "buildVersion": "6",
           "date": "2026-12-12T22:32:33+01:00",
           "localizedDescription": "Nuova home: in cima «In base a», con la card del meteo (ora da Open-Meteo, con MET Norway di riserva) e la card degli eventi del giorno. Una barra per descrivere a parole l'occasione: l'AI usa la tua descrizione per comporre i look. In più il promemoria per i capi in lavanderia e una riga di capi da rimettere in giro.",
