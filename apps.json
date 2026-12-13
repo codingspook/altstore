@@ -132,6 +132,16 @@
       "versions": [
         {
           "version": "0.5",
+          "buildVersion": "8",
+          "date": "2026-12-13T23:38:48+01:00",
+          "localizedDescription": "Il profilo si apre dall'avatar tondo in alto a destra in Oggi (il tuo volto dalla foto base, o le iniziali), non più da una tab. La riga \"Da rispolverare\" mostra solo i capi già indossati ma non negli ultimi 30 giorni.",
+          "downloadURL": "https://github.com/codingspook/altstore/releases/download/wearwhat-0.5-8/WearWhat.ipa",
+          "size": 7063470,
+          "sha256": "a2648a8d2bc27f70e450371a60a38c81a4b2b33bff21cf9b209d8f77e9930603",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.5",
           "buildVersion": "7",
           "date": "2026-12-13T14:56:49+01:00",
           "localizedDescription": "Pull to refresh nella tab Oggi: lo spinner accanto al titolo ora si vede per tutto l'aggiornamento. La card del meteo mostra il cielo e la temperatura di adesso (con la luna di notte), non più il tempo peggiore della giornata.",
