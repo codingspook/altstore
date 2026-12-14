@@ -132,6 +132,16 @@
       "versions": [
         {
           "version": "0.5",
+          "buildVersion": "9",
+          "date": "2026-12-14T15:17:08+01:00",
+          "localizedDescription": "Capi inseribili a mano da un modulo (menu + del Guardaroba). Le immagini dei capi generate con l'AI sono dritte, senza pieghe e in stile catalogo; dal Profilo puoi rifare quelle esistenti. Pinch to zoom su capi, outfit e look. Avatar più grande in Liquid Glass, un tocco di colore sulle mini card delle occasioni e tab bar sempre espansa.",
+          "downloadURL": "https://github.com/codingspook/altstore/releases/download/wearwhat-0.5-9/WearWhat.ipa",
+          "size": 7136987,
+          "sha256": "8a3d8004f462ebcce5b231856a97b1ca50617056f30c01afb0eb31946eefdf56",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.5",
           "buildVersion": "8",
           "date": "2026-12-13T23:38:48+01:00",
           "localizedDescription": "Il profilo si apre dall'avatar tondo in alto a destra in Oggi (il tuo volto dalla foto base, o le iniziali), non più da una tab. La riga \"Da rispolverare\" mostra solo i capi già indossati ma non negli ultimi 30 giorni.",
