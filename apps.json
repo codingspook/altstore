@@ -18,13 +18,13 @@
       "versions": [
         {
           "version": "1.0",
-          "buildVersion": "20261216.121007",
-          "date": "2026-12-16T12:10:39+01:00",
-          "downloadURL": "https://github.com/codingspook/altstore/releases/download/1.0-20261216.121007/Quarterdeck.ipa",
-          "size": 1880788,
-          "sha256": "aa4a131c89f7a3d12106d3fa909b0a6efcfa9589aadb08e76610337ec9420249",
+          "buildVersion": "20261216.124801",
+          "date": "2026-12-16T12:51:29+01:00",
+          "downloadURL": "https://github.com/codingspook/altstore/releases/download/1.0-20261216.124801/Quarterdeck.ipa",
+          "size": 1925567,
+          "sha256": "1618f6abb66ac6106dc631c92d7a547acb729f9c86db65a1b4e6c3c30075eee0",
           "minOSVersion": "15.0",
-          "localizedDescription": "Il widget musicale segue il Mac che sta suonando: titolo e copertina aprono Spotify e il volume è quello di quel Mac. I widget non mostrano più il titolo. Lo split view sta nel menu quando un solo Mac è visibile."
+          "localizedDescription": "I progetti di Claude e Grok si chiamano «progetto - ultimo thread attivo». Il tap apre i thread in una lightbox, che si chiude trascinandola, come il player. Su iPhone 7 il contenuto resta nella schermata e in orizzontale le app riempiono la colonna."
         }
       ],
       "appPermissions": {
