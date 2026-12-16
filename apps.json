@@ -18,13 +18,13 @@
       "versions": [
         {
           "version": "1.0",
-          "buildVersion": "20261216.115224",
-          "date": "2026-12-16T11:52:31+01:00",
-          "downloadURL": "https://github.com/codingspook/altstore/releases/download/1.0-20261216.115224/Quarterdeck.ipa",
-          "size": 1869728,
-          "sha256": "7b31f91788ed202425a2d899bde5a5e9d60cc353496ae4458e9ca916e8c68863",
+          "buildVersion": "20261216.121007",
+          "date": "2026-12-16T12:10:39+01:00",
+          "downloadURL": "https://github.com/codingspook/altstore/releases/download/1.0-20261216.121007/Quarterdeck.ipa",
+          "size": 1880788,
+          "sha256": "aa4a131c89f7a3d12106d3fa909b0a6efcfa9589aadb08e76610337ec9420249",
           "minOSVersion": "15.0",
-          "localizedDescription": "Toccare una conversazione su un Mac in stop ora lo sveglia e la apre appena è pronto; Wake-on-LAN più affidabile."
+          "localizedDescription": "Il widget musicale segue il Mac che sta suonando: titolo e copertina aprono Spotify e il volume è quello di quel Mac. I widget non mostrano più il titolo. Lo split view sta nel menu quando un solo Mac è visibile."
         }
       ],
       "appPermissions": {
