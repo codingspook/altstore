@@ -18,13 +18,13 @@
       "versions": [
         {
           "version": "1.0",
-          "buildVersion": "20261216.124801",
-          "date": "2026-12-16T12:51:29+01:00",
-          "downloadURL": "https://github.com/codingspook/altstore/releases/download/1.0-20261216.124801/Quarterdeck.ipa",
-          "size": 1925567,
-          "sha256": "1618f6abb66ac6106dc631c92d7a547acb729f9c86db65a1b4e6c3c30075eee0",
+          "buildVersion": "20261216.161528",
+          "date": "2026-12-16T16:15:52+01:00",
+          "downloadURL": "https://github.com/codingspook/altstore/releases/download/1.0-20261216.161528/Quarterdeck.ipa",
+          "size": 1922163,
+          "sha256": "39f7880b6c582b1776499d469f18ea8683fecbb15f5f6ece47fad61e0137ff0f",
           "minOSVersion": "15.0",
-          "localizedDescription": "I progetti di Claude e Grok si chiamano «progetto - ultimo thread attivo». Il tap apre i thread in una lightbox, che si chiude trascinandola, come il player. Su iPhone 7 il contenuto resta nella schermata e in orizzontale le app riempiono la colonna."
+          "localizedDescription": "Novità: risveglio Wake-on-LAN tramite un altro Mac, comandi in coda finché il Mac si sveglia, menu per l'accesso a Claude in Deckhand."
         }
       ],
       "appPermissions": {
