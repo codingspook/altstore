@@ -59,6 +59,16 @@
       },
       "versions": [
         {
+          "version": "1.8",
+          "buildVersion": "9",
+          "date": "2026-12-17T17:07:52+01:00",
+          "localizedDescription": "Novità: orario previsto di fine accanto al tempo trascorso; video programmato più chiaro, con cronometro e REC. Correzioni: la musica passa al brano successivo a brano finito invece di tornare a un drop precedente; nello scrubber video a destra il tempo rimanente; se un'altra app prende l'audio WaveSet non se lo riprende; attrezzatura abbreviata per far stare i complex; titoli delle playlist più leggibili.",
+          "downloadURL": "https://github.com/codingspook/altstore/releases/download/waveset-1.8-9/WaveSet-1.8-9.ipa",
+          "size": 8569295,
+          "sha256": "c6bf77db93ae7156c5352b8dad90e9710f9f98fb9a3d2d893beb7d4abb6104e7",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.7",
           "buildVersion": "8",
           "date": "2026-12-14T18:25:53+01:00",
