@@ -18,13 +18,13 @@
       "versions": [
         {
           "version": "1.0",
-          "buildVersion": "20261216.161528",
-          "date": "2026-12-16T16:15:52+01:00",
-          "downloadURL": "https://github.com/codingspook/altstore/releases/download/1.0-20261216.161528/Quarterdeck.ipa",
-          "size": 1922163,
-          "sha256": "39f7880b6c582b1776499d469f18ea8683fecbb15f5f6ece47fad61e0137ff0f",
+          "buildVersion": "20261217.125913",
+          "date": "2026-12-17T12:59:32+01:00",
+          "downloadURL": "https://github.com/codingspook/altstore/releases/download/1.0-20261217.125913/Quarterdeck.ipa",
+          "size": 2004375,
+          "sha256": "b73dbbd8e59845294c2517370df153dd56ff2872e444d13306f67d4b47eeb6fd",
           "minOSVersion": "15.0",
-          "localizedDescription": "Novità: risveglio Wake-on-LAN tramite un altro Mac, comandi in coda finché il Mac si sveglia, menu per l'accesso a Claude in Deckhand."
+          "localizedDescription": "Notifiche di Teams dai Mac (banner e campanella in alto); 'Tutti gli agents' nella card Agents."
         }
       ],
       "appPermissions": {
