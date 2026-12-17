@@ -18,13 +18,13 @@
       "versions": [
         {
           "version": "1.0",
-          "buildVersion": "20261217.125913",
-          "date": "2026-12-17T12:59:32+01:00",
-          "downloadURL": "https://github.com/codingspook/altstore/releases/download/1.0-20261217.125913/Quarterdeck.ipa",
-          "size": 2004375,
-          "sha256": "b73dbbd8e59845294c2517370df153dd56ff2872e444d13306f67d4b47eeb6fd",
+          "buildVersion": "20261217.141318",
+          "date": "2026-12-17T14:13:43+01:00",
+          "downloadURL": "https://github.com/codingspook/altstore/releases/download/1.0-20261217.141318/Quarterdeck.ipa",
+          "size": 2028521,
+          "sha256": "80d3a823a355f104cf36d730bf7d5cc52f646463765ed2e365d0950dd8e1505f",
           "minOSVersion": "15.0",
-          "localizedDescription": "Notifiche di Teams dai Mac (banner e campanella in alto); 'Tutti gli agents' nella card Agents."
+          "localizedDescription": "Notifiche: tutte le app del Mac, raggruppate per app come nel Centro Notifiche."
         }
       ],
       "appPermissions": {
