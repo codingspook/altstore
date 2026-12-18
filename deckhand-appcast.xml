@@ -3,13 +3,13 @@
   <channel>
     <title>Deckhand</title>
     <item>
-      <title>Deckhand 1.0 (20261217.141347)</title>
-      <pubDate>Thu, 17 Dec 2026 14:14:08 +0100</pubDate>
-      <sparkle:version>20261217.141347</sparkle:version>
+      <title>Deckhand 1.0 (20261218.094953)</title>
+      <pubDate>Fri, 18 Dec 2026 09:50:13 +0100</pubDate>
+      <sparkle:version>20261218.094953</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Inoltra all'iPhone le notifiche di tutte le app (serve Accesso completo al disco).</p>]]></description>
-      <enclosure url="https://github.com/codingspook/altstore/releases/download/deckhand-1.0-20261217.141347/Deckhand.zip" sparkle:edSignature="qZPxvOnv6/wNxj8d831ZU5/TGIKF/UudoMsYv7nV+3u8yIExKeHoRm11n08DIAmXFOrmWcccKCKxcJmUrimVDA==" length="3006739" type="application/octet-stream"/>
+      <description><![CDATA[<p>Non inoltra le notifiche di Insomnia; ricorda le notifiche cancellate dall'iPhone.</p>]]></description>
+      <enclosure url="https://github.com/codingspook/altstore/releases/download/deckhand-1.0-20261218.094953/Deckhand.zip" sparkle:edSignature="/djQBRRBcf/aQiptvsF6ILbAGwQoPpBzDujF2CD1rWypErZ0HcpGEU0dfwh4xnUguM0qFnriK5MyjVlYiWa6AQ==" length="3014925" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
