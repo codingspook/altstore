@@ -18,13 +18,13 @@
       "versions": [
         {
           "version": "1.0",
-          "buildVersion": "20261218.094931",
-          "date": "2026-12-18T09:49:50+01:00",
-          "downloadURL": "https://github.com/codingspook/altstore/releases/download/1.0-20261218.094931/Quarterdeck.ipa",
-          "size": 2049681,
-          "sha256": "efc7ae0cfb2765972958c0b50b0549763eb9b3b026e7c7df5088a9788d869acc",
+          "buildVersion": "20261218.105402",
+          "date": "2026-12-18T10:54:30+01:00",
+          "downloadURL": "https://github.com/codingspook/altstore/releases/download/1.0-20261218.105402/Quarterdeck.ipa",
+          "size": 2049674,
+          "sha256": "91a1a38e234fdd62d78ef225769b2c7d803824c7cb33dc422178a65f04e209ce",
           "minOSVersion": "15.0",
-          "localizedDescription": "Notifiche: si possono cancellare (una, per app o tutte); niente più notifiche di Insomnia."
+          "localizedDescription": "Lightbox dei project: toccando un thread si apre il project in Claude Desktop con il thread affiancato; i thread hanno il nome del project"
         }
       ],
       "appPermissions": {
