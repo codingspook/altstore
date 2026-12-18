@@ -18,13 +18,13 @@
       "versions": [
         {
           "version": "1.0",
-          "buildVersion": "20261218.105402",
-          "date": "2026-12-18T10:54:30+01:00",
-          "downloadURL": "https://github.com/codingspook/altstore/releases/download/1.0-20261218.105402/Quarterdeck.ipa",
-          "size": 2049674,
-          "sha256": "91a1a38e234fdd62d78ef225769b2c7d803824c7cb33dc422178a65f04e209ce",
+          "buildVersion": "20261218.110829",
+          "date": "2026-12-18T11:08:50+01:00",
+          "downloadURL": "https://github.com/codingspook/altstore/releases/download/1.0-20261218.110829/Quarterdeck.ipa",
+          "size": 2055524,
+          "sha256": "ee284a7fe874caea296e019bfd3fc00dfffd59d48b5c55d468691308b9d85678",
           "minOSVersion": "15.0",
-          "localizedDescription": "Lightbox dei project: toccando un thread si apre il project in Claude Desktop con il thread affiancato; i thread hanno il nome del project"
+          "localizedDescription": "Tieni premuto un thread nella lightbox dei project per dettargli un messaggio; copertina del mini player più grande"
         }
       ],
       "appPermissions": {
