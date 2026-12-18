@@ -18,13 +18,13 @@
       "versions": [
         {
           "version": "1.0",
-          "buildVersion": "20261218.110829",
-          "date": "2026-12-18T11:08:50+01:00",
-          "downloadURL": "https://github.com/codingspook/altstore/releases/download/1.0-20261218.110829/Quarterdeck.ipa",
-          "size": 2055524,
-          "sha256": "ee284a7fe874caea296e019bfd3fc00dfffd59d48b5c55d468691308b9d85678",
+          "buildVersion": "20261218.142757",
+          "date": "2026-12-18T14:28:25+01:00",
+          "downloadURL": "https://github.com/codingspook/altstore/releases/download/1.0-20261218.142757/Quarterdeck.ipa",
+          "size": 2074427,
+          "sha256": "d3094e4c87fa81249e1fbe641259aa5a0673f9f0c09601da175c493605e49f1d",
           "minOSVersion": "15.0",
-          "localizedDescription": "Tieni premuto un thread nella lightbox dei project per dettargli un messaggio; copertina del mini player più grande"
+          "localizedDescription": "Novità: swipe a sinistra per cancellare una notifica del Mac o un intero gruppo, come nel Centro Notifiche."
         }
       ],
       "appPermissions": {
