@@ -59,6 +59,16 @@
       },
       "versions": [
         {
+          "version": "1.8.1",
+          "buildVersion": "10",
+          "date": "2026-12-24T12:55:04+01:00",
+          "localizedDescription": "Novità: recuperi e serie a tempo si saltano subito; \"Fatto\" sulle serie a ripetizioni si attiva dopo 1 secondo. Correzioni: un segmento saltato durante la pausa non dura più del dovuto alla ripresa.",
+          "downloadURL": "https://github.com/codingspook/altstore/releases/download/waveset-1.8.1-10/WaveSet-1.8.1-10.ipa",
+          "size": 8578192,
+          "sha256": "2afd77a4922f12c9bce24facf44b967e38510b929f319feb381a1b994c1f46a5",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.8",
           "buildVersion": "9",
           "date": "2026-12-17T17:07:52+01:00",
