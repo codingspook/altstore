@@ -18,13 +18,13 @@
       "versions": [
         {
           "version": "1.0",
-          "buildVersion": "20261218.142757",
-          "date": "2026-12-18T14:28:25+01:00",
-          "downloadURL": "https://github.com/codingspook/altstore/releases/download/1.0-20261218.142757/Quarterdeck.ipa",
-          "size": 2074427,
-          "sha256": "d3094e4c87fa81249e1fbe641259aa5a0673f9f0c09601da175c493605e49f1d",
+          "buildVersion": "20261224.115238",
+          "date": "2026-12-24T11:53:06+01:00",
+          "downloadURL": "https://github.com/codingspook/altstore/releases/download/1.0-20261224.115238/Quarterdeck.ipa",
+          "size": 2040679,
+          "sha256": "fe0ebef1eb96ae5578e0ad7c64d6e837aadc39ba46452b70020e45ac2b218690",
           "minOSVersion": "15.0",
-          "localizedDescription": "Novità: swipe a sinistra per cancellare una notifica del Mac o un intero gruppo, come nel Centro Notifiche."
+          "localizedDescription": "Novità: tocca un project per aprire la chat del coordinatore sul Mac; swipe tra i Mac più pulito; copertina del mini player ridimensionata; un tocco fuori chiude il player; il pannello notifiche si chiude quando è vuoto."
         }
       ],
       "appPermissions": {
