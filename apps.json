@@ -59,6 +59,16 @@
       },
       "versions": [
         {
+          "version": "1.9",
+          "buildVersion": "11",
+          "date": "2026-12-28T18:56:36+01:00",
+          "localizedDescription": "Novità:\n• Combo: ora puoi concatenare più di due esercizi nella stessa serie, riordinarli e rimuoverli. I vecchi complex si chiamano combo e restano come prima.\n• Modalità essenziale in allenamento: solo anello e numeri, si entra e si esce con il pinch.\n• Fotocamera: griglia 3×3 sull'anteprima a tutto schermo (si disattiva dalle Impostazioni).\n• Apple Watch: anteprima della fotocamera più fluida e collegamento più affidabile dopo una reinstallazione.",
+          "downloadURL": "https://github.com/codingspook/altstore/releases/download/waveset-1.9-11/WaveSet-1.9-11.ipa",
+          "size": 8672186,
+          "sha256": "5074a3b626cd84863f4e786a403d5303d8794a6ee26b7991042e489915f20de7",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.8.1",
           "buildVersion": "10",
           "date": "2026-12-24T12:55:04+01:00",
