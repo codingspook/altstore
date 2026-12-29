@@ -18,13 +18,13 @@
       "versions": [
         {
           "version": "1.0",
-          "buildVersion": "20261229.162516",
-          "date": "2026-12-29T16:25:54+01:00",
-          "downloadURL": "https://github.com/codingspook/altstore/releases/download/1.0-20261229.162516/Quarterdeck.ipa",
-          "size": 2049779,
-          "sha256": "2afc7fd37a5c4f1820000b85124790682af1238bb8755f5cbdb5aa5239857e4b",
+          "buildVersion": "20261229.222053",
+          "date": "2026-12-29T22:21:19+01:00",
+          "downloadURL": "https://github.com/codingspook/altstore/releases/download/1.0-20261229.222053/Quarterdeck.ipa",
+          "size": 2053420,
+          "sha256": "b98a6b1ce96e6b40cbdb8b19796ff1c71bf5e2d88bbd7d8b9ec6f3bb3dcde65c",
           "minOSVersion": "15.0",
-          "localizedDescription": "Novità: nella split view il riquadro App è una griglia 3×3, con 8 app e in basso a destra il selettore di tutte le app; lo swipe che chiude il player non preme più quello che c'è sotto il dito."
+          "localizedDescription": "Novità: nella split view in orizzontale più spazio tra le due schede e angoli concentrici per app e sessioni."
         }
       ],
       "appPermissions": {
